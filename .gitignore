@@ -12,6 +12,7 @@ downloads/
 eggs/
 .eggs/
 lib/
+!건축학과_웹사이트/lib/
 lib64/
 parts/
 sdist/
